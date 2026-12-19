@@ -1,0 +1,6 @@
+{
+  "name": "Threat-Sentinel Console",
+  "description": "Light-theme React operations console for the Threat-Sentinel DNS threat investigation and administration API, built with pure external CSS and a centralized JavaScript API client.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
